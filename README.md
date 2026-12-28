@@ -1,36 +1,19 @@
-Hi, I'm Vishwajeet. I'm a 2nd-year CS student at NMIMS Hyderabad.
+### Vishwajeet Bedse
 
-I build small tools and browser extensions, and I'm learning by working on open-source projects. I mostly use C, Rust, Python, and TypeScript.
+2nd-year Computer Engineering student at NMIMS Hyderabad. I build small tools, browser extensions, and local-first software in **C, Rust, Python, and TypeScript**.
 
-**Projects**
-- [offload](https://github.com/vishwajeetbedse/offload) — Windows disk analyzer in Rust that only reads your files, plus an optional Python helper
-- [Jacamar](https://github.com/vishwajeetbedse/Jacamar) — helps find open GitHub issues nobody is working on yet
-- [Diagnostrix](https://github.com/vishwajeetbedse/Diagnostrix) — hackathon prototype that checks prescriptions for wrong doses and bad drug mixes using FDA data
-- [Notebook2PDF](https://github.com/vishwajeetbedse/Notebook2PDF) — turns `.ipynb` notebooks into clean PDFs right in your browser
+#### Selected Projects
+- **[offload](https://github.com/vishwajeetbedse/offload)** — Read-only Windows disk analyzer in Rust, with an optional Python explainer.
+- **[Jacamar](https://github.com/vishwajeetbedse/Jacamar)** — Finds unclaimed GitHub issues by filtering out assigned, PR-linked, and stale tickets.
+- **[Diagnostrix](https://github.com/vishwajeetbedse/Diagnostrix)** — Hackathon prototype that checks medication orders for overdoses and drug interactions using FDA data.
+- **[Notebook2PDF](https://github.com/vishwajeetbedse/Notebook2PDF)** — Browser-only tool to turn `.ipynb` notebooks into clean, printable PDFs.
 
-**Open-source PRs (merged)**
-- [z-galaxy/zlink#479](https://github.com/z-galaxy/zlink/pull/479) — let users pick the integer type in codegen (Rust)
-- [Zaneham/Booth](https://github.com/Zaneham/Booth) — cleaned up tests and reported bugs (C)
-- [study8677/repobrain](https://github.com/study8677/repobrain) — fixed a FastAPI routing bug (Python)
-- [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — added tests (TypeScript)
-
-**Links**
-[Website](https://vishwajeetbedse.github.io) · [LinkedIn](https://www.linkedin.com/in/vishwajeet-bedse/) · [LeetCode](https://leetcode.com/u/Vishwajeet_Bedse/)
+#### Open Source
+- **[z-galaxy/zlink#479](https://github.com/z-galaxy/zlink/pull/479)** — Configurable integer type support in `zlink-codegen` *(Rust)*
+- **[Zaneham/Booth](https://github.com/Zaneham/Booth)** — Test fixture cleanup and bug reports *(C)*
+- **[study8677/repobrain](https://github.com/study8677/repobrain)** — FastAPI empty-prefix router fix *(Python)*
+- **[onlyreadai/onlyread](https://github.com/onlyreadai/onlyread)** — Unit test coverage *(TypeScript)*
 
 ---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-dark.svg" />
-    <img alt="3D Contribution Calendar" src="./profile-3d-contrib/profile-light.svg" width="100%" />
-  </picture>
-</p>
-
-<div align="center">
-  <a href="https://commit-history.com/vishwajeetbedse">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/vishwajeetbedse?theme=dark" />
-      <img alt="vishwajeetbedse's commit history" src="https://commit-history.com/embed/vishwajeetbedse" width="100%" />
-    </picture>
-  </a>
-</div>
+[Website](https://vishwajeetbedse.github.io) · [LinkedIn](https://www.linkedin.com/in/vishwajeet-bedse/) · [LeetCode](https://leetcode.com/u/Vishwajeet_Bedse/)
