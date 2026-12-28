@@ -20,15 +20,6 @@ I build small tools and browser extensions, and I'm learning by working on open-
 ---
 
 <p align="center">
-  <a href="https://github.com/vishwajeetbedse">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-terminal-style-five.vercel.app/api/stats?username=vishwajeetbedse&theme=atom&headerStyle=retro" />
-      <img alt="GitHub Stats Terminal" src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=vishwajeetbedse&theme=github&headerStyle=retro" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-dark.svg" />
     <img alt="3D Contribution Calendar" src="./profile-3d-contrib/profile-light.svg" width="100%" />
