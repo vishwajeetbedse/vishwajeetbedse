@@ -10,9 +10,9 @@
 
 #### Open Source
 - **[z-galaxy/zlink#479](https://github.com/z-galaxy/zlink/pull/479)** — Configurable integer type support in `zlink-codegen` *(Rust)*
-- **[Zaneham/Booth](https://github.com/Zaneham/Booth)** — Test fixture cleanup and bug reports *(C)*
-- **[study8677/repobrain](https://github.com/study8677/repobrain)** — FastAPI empty-prefix router fix *(Python)*
-- **[onlyreadai/onlyread](https://github.com/onlyreadai/onlyread)** — Unit test coverage *(TypeScript)*
+- **[Zaneham/Booth#441](https://github.com/Zaneham/Booth/pull/441)** — Test fixture cleanup *(C)* · reported [#442](https://github.com/Zaneham/Booth/issues/442), [#443](https://github.com/Zaneham/Booth/issues/443)
+- **[study8677/repobrain#495](https://github.com/study8677/repobrain/pull/495)** — FastAPI empty-prefix router fix *(Python)*
+- **[onlyreadai/onlyread#182](https://github.com/onlyreadai/onlyread/pull/182)** — Unit test coverage *(TypeScript)*
 
 ---
 
