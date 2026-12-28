@@ -16,3 +16,27 @@ I build small tools and browser extensions, and I'm learning by working on open-
 
 **Links**
 [Website](https://vishwajeetbedse.github.io) · [LinkedIn](https://www.linkedin.com/in/vishwajeet-bedse/) · [LeetCode](https://leetcode.com/u/Vishwajeet_Bedse/)
+
+---
+
+<p align="center">
+  <a href="https://github.com/vishwajeetbedse">
+    <img alt="GitHub Stats Terminal" src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=vishwajeetbedse&theme=tokyonight&headerStyle=mac" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <img alt="3D Contribution Calendar" src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
+  </picture>
+</p>
+
+<div align="center">
+  <a href="https://commit-history.com/vishwajeetbedse">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/vishwajeetbedse?theme=dark" />
+      <img alt="vishwajeetbedse's commit history" src="https://commit-history.com/embed/vishwajeetbedse" width="100%" />
+    </picture>
+  </a>
+</div>
